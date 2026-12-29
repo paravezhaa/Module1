@@ -28,3 +28,4 @@ print(x.imag)
 
 
 ## Result
+Thus, the Python program to create a complex number and display its real and imaginary parts was successfully implemented and executed, and the output was verified.
